@@ -1,0 +1,72 @@
+{
+  "models": {
+    "M1": {
+      "N": 17379,
+      "k": 43,
+      "max_abs_beta_error": 4.1444181420047244e-11,
+      "max_abs_cluster_se_error": 3.084199562408685e-12
+    },
+    "M2": {
+      "N": 17379,
+      "k": 66,
+      "max_abs_beta_error": 4.11386480436704e-11,
+      "max_abs_cluster_se_error": 2.918831842890768e-12
+    },
+    "M3": {
+      "N": 15720,
+      "k": 66,
+      "max_abs_beta_error": 6.9748651299050834e-12,
+      "max_abs_cluster_se_error": 5.287992266289621e-13
+    },
+    "M4": {
+      "N": 17379,
+      "k": 66,
+      "max_abs_beta_error": 4.11386480436704e-11,
+      "max_abs_cluster_se_error": 4.7096770927623766e-12
+    }
+  },
+  "forecast": {
+    "base": {
+      "max_abs_prediction_error": 2.5715962692629546e-10,
+      "training_smearing_factor": 1.1957419955140631,
+      "mae": 83.27261207330146,
+      "rmse": 121.14180161600936,
+      "wape": 0.3798993787586278
+    },
+    "interaction": {
+      "max_abs_prediction_error": 1.4891838873154484e-09,
+      "training_smearing_factor": 1.0747443335143825,
+      "mae": 49.50192434188983,
+      "rmse": 80.60004748862386,
+      "wape": 0.22583355843679567
+    },
+    "seasonal": {
+      "mae": 79.95043497535264,
+      "rmse": 119.58926633614539,
+      "wape": 0.3647432189575406
+    }
+  },
+  "contrasts": {
+    "M1": {
+      "max_abs_linear_combination_error": 8.295794606816287e-14
+    },
+    "M2": {
+      "max_abs_linear_combination_error": 9.348077867343818e-13
+    },
+    "M3": {
+      "max_abs_linear_combination_error": 3.390621117205228e-13
+    },
+    "M4": {
+      "max_abs_linear_combination_error": 9.348077867343818e-13
+    }
+  },
+  "status": "passed",
+  "input_sha256": "c2f96a3d747a2a70602288f7cd49d59dd6b8291fea4072d1866734e4d5dd7348",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "reportlab": "4.4.9",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

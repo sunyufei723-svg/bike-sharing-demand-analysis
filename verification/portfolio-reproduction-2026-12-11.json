@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "verified_date": "2026-12-11",
+  "mode": "fresh standalone Stata run from the public project directory",
+  "input_sha256": "c2f96a3d747a2a70602288f7cd49d59dd6b8291fea4072d1866734e4d5dd7348",
+  "checks": [
+    {
+      "file": "estimates.csv",
+      "rows": 336,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "models.csv",
+      "rows": 4,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "effects.csv",
+      "rows": 104,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tests.csv",
+      "rows": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "predictions.csv",
+      "rows": 17379,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "validation.csv",
+      "rows": 3,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tables/table1_descriptive.csv",
+      "rows": 5,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tables/table2_regressions.csv",
+      "rows": 6,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tables/table3_effects.csv",
+      "rows": 6,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tables/table4_robustness.csv",
+      "rows": 4,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "tables/table5_validation.csv",
+      "rows": 3,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "figures/figure1_data.csv",
+      "rows": 48,
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "figures/figure2_data.csv",
+      "rows": 24,
+      "max_abs_error": 0.0
+    }
+  ]
+}

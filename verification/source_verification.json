@@ -1,0 +1,17 @@
+{
+  "source_url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+  "checked_date": "2026-12-04",
+  "source_zip_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "original_rows": 17379,
+  "course_rows": 17379,
+  "aligned_columns": {
+    "instant=hour_id": true,
+    "dteday=date": true,
+    "hr=hour": true,
+    "cnt=rental_count": true,
+    "workingday=workingday": true,
+    "weathersit=weather_raw": true,
+    "temp=temp_norm": true,
+    "windspeed=wind_norm": true
+  }
+}

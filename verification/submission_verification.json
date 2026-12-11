@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "verified_date": "2026-12-09",
+  "clean_inputs": [
+    "final_project_submission.do",
+    "bike_regression.csv"
+  ],
+  "do_file_sha256": "1e42b1ca717bfc0c07ce3ed275066a7293d9c80e4537d66701216a8f7565c4dc",
+  "input_csv_sha256": "c2f96a3d747a2a70602288f7cd49d59dd6b8291fea4072d1866734e4d5dd7348",
+  "checks": {
+    "estimates": {
+      "rows": 336,
+      "max_abs_error": 0.0
+    },
+    "models": {
+      "rows": 4,
+      "max_abs_error": 0.0
+    },
+    "effects": {
+      "rows": 104,
+      "max_abs_error": 0.0
+    },
+    "tests": {
+      "rows": 1,
+      "max_abs_error": 0.0
+    },
+    "validation": {
+      "rows": 3,
+      "max_abs_error": 0.0
+    },
+    "table1": {
+      "rows": 5,
+      "status": "passed"
+    },
+    "table2": {
+      "rows": 6,
+      "status": "passed"
+    },
+    "table3": {
+      "rows": 6,
+      "max_abs_error": 0.0
+    },
+    "table4": {
+      "rows": 4,
+      "status": "passed"
+    },
+    "table5": {
+      "rows": 3,
+      "max_abs_error": 0.0
+    },
+    "figure1": {
+      "rows": 48,
+      "max_abs_error": 0.0
+    },
+    "figure2": {
+      "rows": 24,
+      "max_abs_error": 0.0
+    },
+    "predictions": {
+      "rows": 17379,
+      "max_abs_error": 0.0
+    }
+  }
+}
